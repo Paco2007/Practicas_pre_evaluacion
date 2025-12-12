@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>    
+    <meta charset="utf-8">
+    <title>Panel de alerta de caldera SJT-912</title>    
+
+<style>
+    .titulo {font-family: consolas; font-size: 36px; text-align: center;}
+    .body {background-color: grey;  color: white; text-align: center;}
+    .boton-alerta { color: black; border: none; border-radius: 50%; margin: 10px; cursor: pointer;}
+    .boton-normal { background-color: green;}
+    .boton-precaucion { background-color: yellow;}
+    .boton-peligro { background-color: red;}
+    .contenedor-status {height: 150px; font-size: 40px;}
+</style>
+</head>
+</html>
+<body>
+    <h1 class="titulo"><b>Panel de alerta de caldera SJT-912</b></h1>
+    <p>
+        <a href="/normal"><button class="boton-alerta boton-normal">Operacion Nominal</button></a>
+    </p>
+    <p>
+        <a href="/precaucion"><button class="boton-alerta boton-precaucion">Alerta de mantenimiento</button></a>
+    </p>
+    <p>
+        <a href="/peligro"><button class="boton-alerta boton-peligro">Falla critica</button></a>
+    </p>
+</body>
